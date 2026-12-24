@@ -7,7 +7,7 @@
     ".": "./src/index.ts"
   },
   "dependencies": {
-    "viem": "^2.21.55",
+    "viem": "^2.58.15",
     "zod": "^3.24.1"
   }
 }
